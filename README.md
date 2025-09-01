@@ -31,7 +31,7 @@
 - **Data Science:** pandas, NumPy, scikit-learn, matplotlib
 - **Инструменты:** Jupyter Notebook, Git, Directus
 - **Базы данных:** SQLite, работа с базами данных
-- **Английский язык:** B2 (Upper-Intermediate)
+- **Английский язык:** C1 (Advanced)
 
 ## 📚 Образование
 
